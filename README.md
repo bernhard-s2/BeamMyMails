@@ -1,4 +1,4 @@
-🇩🇪  **Deutsche Beschreibung:** [ aufmMyMails bit-field.de](https://linux.bit-field.de/BeamMyMails.de.html)
+🇩🇪  **Deutsche Beschreibung:** [ BeamMyMails auf bit-field.de](https://linux.bit-field.de/BeamMyMails.de.html)
 
 
 
